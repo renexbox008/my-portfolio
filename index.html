@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional portfolio of Swarnava Roy, Certified Ethical Hacker (CEH v12 Master) and GRC Intern. Specializing in VAPT, IS Audits, ISO 27001, and Information Security.">
+    <meta name="author" content="Swarnava Roy">
+    <meta name="keywords" content="Swarnava Roy, Ethical Hacker, GRC Intern, Cybersecurity, VAPT, Penetration Testing, CEH v12, IEMLabs, Information Security, ISO 27001">
+    <meta property="og:title" content="Swarnava Roy | Certified Ethical Hacker & GRC Analyst">
+    <meta property="og:description" content="Explore the cybersecurity portfolio of Swarnava Roy: CEH v12 Master, GRC Analyst, and VAPT specialist.">
+    <meta property="og:type" content="website">
+    <title>Swarnava Roy | Certified Ethical Hacker & GRC Analyst</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="cyber-theme-dark">
+    <!-- Particle Background Canvas -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Scanning Overlay Effect -->
+    <div class="scanner-sweep"></div>
+    <div class="grid-overlay"></div>
+
+    <!-- Main Container -->
+    <div class="app-container">
+        <!-- Top Status Bar / Header -->
+        <header class="cyber-header">
+            <div class="header-logo">
+                <span class="glitch-text" data-text="SWARNAVA_ROY">SWARNAVA_ROY</span>
+                <span class="text-tag">// SEC_OPS_PORTFOLIO</span>
+            </div>
+            
+            <div class="system-status">
+                <span class="status-indicator-dot green"></span>
+                <span class="status-label text-mono">STATUS: ACTIVE_SHIELD</span>
+            </div>
+            
+            <nav class="cyber-nav">
+                <a href="#dashboard" class="nav-item active" data-nav="dashboard">[01_HUD]</a>
+                <a href="#terminal" class="nav-item" data-nav="terminal">[02_SHELL]</a>
+                <a href="#skills" class="nav-item" data-nav="skills">[03_SKILLS]</a>
+                <a href="#experience" class="nav-item" data-nav="experience">[04_LOGS]</a>
+                <a href="#certs" class="nav-item" data-nav="certs">[05_CREDS]</a>
+                <a href="#contact" class="nav-item" data-nav="contact">[06_CONTACT]</a>
+            </nav>
+
+            <div class="header-time text-mono" id="current-time">12:00:00 UTC</div>
+        </header>
+
+        <!-- Main Workspace Area -->
+        <main class="main-workspace">
+            
+            <!-- SECTION 1: DASHBOARD / HUD (Heads-Up Display) -->
+            <section id="dashboard" class="workspace-section active">
+                <div class="section-header">
+                    <h2>SYSTEM OVERVIEW // HUD</h2>
+                    <div class="decor-line"></div>
+                </div>
+
+                <div class="hud-grid">
+                    <!-- Stat Card 1: Leaderboard -->
+                    <div class="hud-card glow-cyan">
+                        <div class="card-corner top-left"></div>
+                        <div class="card-corner top-right"></div>
+                        <div class="card-corner bottom-left"></div>
+                        <div class="card-corner bottom-right"></div>
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        </div>
+                        <div class="card-info">
+                            <span class="card-label">GLOBAL RANKING</span>
+                            <span class="card-value text-cyan">RANK #2</span>
+                            <span class="card-sub text-mono">EC-Council Ethical Hacking Leaderboard</span>
+                        </div>
+                    </div>
+
+                    <!-- Stat Card 2: Cert -->
+                    <div class="hud-card glow-green">
+                        <div class="card-corner top-left"></div>
+                        <div class="card-corner top-right"></div>
+                        <div class="card-corner bottom-left"></div>
+                        <div class="card-corner bottom-right"></div>
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </div>
+                        <div class="card-info">
+                            <span class="card-label">ACCREDITATION</span>
+                            <span class="card-value text-green">CEH v12 MASTER</span>
+                            <span class="card-sub text-mono">EC-Council Certified Ethical Hacker</span>
+                        </div>
+                    </div>
+
+                    <!-- Stat Card 3: Experience -->
+                    <div class="hud-card glow-purple">
+                        <div class="card-corner top-left"></div>
+                        <div class="card-corner top-right"></div>
+                        <div class="card-corner bottom-left"></div>
+                        <div class="card-corner bottom-right"></div>
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                        </div>
+                        <div class="card-info">
+                            <span class="card-label">CURRENT ALIGNMENT</span>
+                            <span class="card-value text-purple">GRC INTERN</span>
+                            <span class="card-sub text-mono">IEMA Research & Development</span>
+                        </div>
+                    </div>
+
+                    <!-- Stat Card 4: Education -->
+                    <div class="hud-card glow-yellow">
+                        <div class="card-corner top-left"></div>
+                        <div class="card-corner top-right"></div>
+                        <div class="card-corner bottom-left"></div>
+                        <div class="card-corner bottom-right"></div>
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2.5 3 6 3s6-1 6-3v-5"/></svg>
+                        </div>
+                        <div class="card-info">
+                            <span class="card-label">ACADEMIC PROFILE</span>
+                            <span class="card-value text-yellow">B.Sc. CS</span>
+                            <span class="card-sub text-mono">Calcutta University / CGPA: 7.06</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Intro / Bio Panel -->
+                <div class="console-panel hero-bio mt-4">
+                    <div class="panel-header">
+                        <span class="panel-title text-mono">SEC_IDENTITY_RECORD // MISSION_STATEMENT</span>
+                        <div class="panel-actions">
+                            <span class="action-dot"></span>
+                            <span class="action-dot"></span>
+                            <span class="action-dot"></span>
+                        </div>
+                    </div>
+                    <div class="panel-body text-layout">
+                        <div class="bio-text">
+                            <h3>Swarnava Roy</h3>
+                            <p class="subtitle text-mono">> CERTIFIED ETHICAL HACKER & GRC COMPLIANCE ANALYST</p>
+                            <p class="mt-3">
+                                Dedicated and certified cybersecurity professional with a passion for offensive and defensive security strategies. Armed with a comprehensive understanding of ethical hacking methodologies, penetration testing, vulnerability assessment (VAPT), and information security (IS) auditing.
+                            </p>
+                            <p>
+                                Specializing in translating complex technical vulnerabilities into risk-rated remediation roadmaps, implementing ISO/IEC 27001:2022 standards, and mapping controls to support GDPR, NIST CSF, and RBI regulations. Committed to strengthening corporate security postures through rigorous, process-driven auditing and ethical hacking exercises.
+                            </p>
+                        </div>
+                        <div class="quick-status-console">
+                            <div class="metric-row">
+                                <span class="metric-key text-mono">LOCATION:</span>
+                                <span class="metric-val">Kolkata, India</span>
+                            </div>
+                            <div class="metric-row">
+                                <span class="metric-key text-mono">LEADERBOARD SCORE (THEORY):</span>
+                                <span class="metric-val text-green">124 / 125</span>
+                            </div>
+                            <div class="metric-row">
+                                <span class="metric-key text-mono">LEADERBOARD SCORE (PRACTICAL):</span>
+                                <span class="metric-val text-green">19 / 20</span>
+                            </div>
+                            <div class="metric-row text-mono">
+                                <span class="metric-key">TRUST_LEVEL:</span>
+                                <span class="metric-val text-cyan">HIGH (MASTER CEH)</span>
+                            </div>
+                            <div class="terminal-action-prompt mt-4">
+                                <a href="#terminal" class="action-btn text-mono nav-trigger" data-target="terminal">> EXECUTE_INTERACTIVE_SHELL</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 2: INTERACTIVE TERMINAL -->
+            <section id="terminal" class="workspace-section">
+                <div class="section-header">
+                    <h2>SECURE TERMINAL SHELL</h2>
+                    <div class="decor-line"></div>
+                </div>
+
+                <div class="terminal-container">
+                    <div class="terminal-bar">
+                        <div class="terminal-dots">
+                            <span class="dot-btn close"></span>
+                            <span class="dot-btn minimize"></span>
+                            <span class="dot-btn expand"></span>
+                        </div>
+                        <div class="terminal-title text-mono">sec_terminal --user guest@swarnava-roy</div>
+                        <div class="terminal-status text-mono text-green">ONLINE</div>
+                    </div>
+                    
+                    <div class="terminal-body" id="terminal-body">
+                        <div class="terminal-output" id="terminal-output">
+                            <div class="line text-mono text-dim">// Initialization complete. Secure link established.</div>
+                            <div class="line text-mono">Welcome to Swarnava Roy's Security Command Line Terminal v1.2.0</div>
+                            <div class="line text-mono">Type <span class="text-green">help</span> to view available operations, or click the query chips below.</div>
+                            <div class="line text-mono">&nbsp;</div>
+                        </div>
+                        
+                        <div class="terminal-input-line">
+                            <span class="prompt text-mono">visitor@swarnava_sec:~$</span>
+                            <input type="text" id="terminal-input" class="text-mono" placeholder="Type a command..." autofocus autocomplete="off" spellcheck="false">
+                        </div>
+                    </div>
+
+                    <!-- Shortcut Command Chips -->
+                    <div class="terminal-chips">
+                        <span class="chip-label text-mono">QUICK RUN:</span>
+                        <button class="terminal-chip text-mono" data-cmd="about">about</button>
+                        <button class="terminal-chip text-mono" data-cmd="skills">skills</button>
+                        <button class="terminal-chip text-mono" data-cmd="experience">experience</button>
+                        <button class="terminal-chip text-mono" data-cmd="certs">certs</button>
+                        <button class="terminal-chip text-mono" data-cmd="contact">contact</button>
+                        <button class="terminal-chip text-mono" data-cmd="clear">clear</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 3: SKILLS MATRIX -->
+            <section id="skills" class="workspace-section">
+                <div class="section-header">
+                    <h2>VULNERABILITY & SKILL MATRIX</h2>
+                    <div class="decor-line"></div>
+                </div>
+
+                <div class="skills-explorer-layout">
+                    <!-- Skills Selection Grid -->
+                    <div class="skills-selector">
+                        
+                        <!-- Category 1: Networking -->
+                        <div class="skills-group">
+                            <h4 class="text-mono text-cyan">// NETWORKING</h4>
+                            <div class="skills-chips-container">
+                                <button class="skill-node" data-skill="nmap">Nmap</button>
+                                <button class="skill-node" data-skill="nessus">Nessus</button>
+                                <button class="skill-node" data-skill="lanwan">LAN/WAN Configuration</button>
+                            </div>
+                        </div>
+
+                        <!-- Category 2: Cybersecurity -->
+                        <div class="skills-group">
+                            <h4 class="text-mono text-green">// CYBERSECURITY</h4>
+                            <div class="skills-chips-container">
+                                <button class="skill-node" data-skill="pentest">Penetration Testing</button>
+                                <button class="skill-node" data-skill="osint">OSINT Techniques</button>
+                                <button class="skill-node" data-skill="vapt">VAPT</button>
+                                <button class="skill-node" data-skill="audit">Information Security Audits</button>
+                                <button class="skill-node" data-skill="iso">ISO/IEC 27001:2022 ISMS</button>
+                                <button class="skill-node" data-skill="risk">Vendor Risk Assessments</button>
+                            </div>
+                        </div>
+
+                        <!-- Category 3: Tools -->
+                        <div class="skills-group">
+                            <h4 class="text-mono text-purple">// SECURITY_TOOLS</h4>
+                            <div class="skills-chips-container">
+                                <button class="skill-node" data-skill="kali">Kali Linux</button>
+                                <button class="skill-node" data-skill="openvas">Openvas</button>
+                                <button class="skill-node" data-skill="wireshark">Wireshark</button>
+                                <button class="skill-node" data-skill="burp">BurpSuite</button>
+                                <button class="skill-node" data-skill="sqlmap">Sqlmap</button>
+                                <button class="skill-node" data-skill="github_tools">VAPT Github Toolkits</button>
+                            </div>
+                        </div>
+
+                        <!-- Category 4: Cloud -->
+                        <div class="skills-group">
+                            <h4 class="text-mono text-yellow">// CLOUD_INFRASTRUCTURE</h4>
+                            <div class="skills-chips-container">
+                                <button class="skill-node" data-skill="aws">AWS</button>
+                                <button class="skill-node" data-skill="azure">Azure Fundamentals</button>
+                            </div>
+                        </div>
+
+                        <!-- Category 5: Soft Skills -->
+                        <div class="skills-group">
+                            <h4 class="text-mono text-red">// HUMAN_SKILLS</h4>
+                            <div class="skills-chips-container">
+                                <button class="skill-node" data-skill="presentation">Presentation</button>
+                                <button class="skill-node" data-skill="teamwork">Teamwork</button>
+                                <button class="skill-node" data-skill="typing">Typing Speed</button>
+                                <button class="skill-node" data-skill="adaptability">Adaptability</button>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Scan Diagnostics Panel -->
+                    <div class="console-panel scan-diagnostics">
+                        <div class="panel-header">
+                            <span class="panel-title text-mono" id="scan-title">DIAGNOSTIC_ANALYSIS // STANDBY</span>
+                            <div class="panel-actions">
+                                <span class="status-badge pulse-text">IDLE</span>
+                            </div>
+                        </div>
+                        <div class="panel-body text-mono" id="scan-result-body">
+                            <div class="scan-standby-message">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="scan-radar-icon"><circle cx="12" cy="12" r="10"/><path d="M12 2a10 10 0 0 1 10 10"/><path d="M12 12l5-5"/></svg>
+                                <p class="mt-3">SELECT A NODE MATRIX ELEMENT TO COMMENCE ACTIVE DIAGNOSTIC SCANNING...</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 4: EXPERIENCE & AUDIT LOGS -->
+            <section id="experience" class="workspace-section">
+                <div class="section-header">
+                    <h2>EXPERIENCE & AUDIT LOGS</h2>
+                    <div class="decor-line"></div>
+                </div>
+
+                <div class="timeline-log">
+                    
+                    <!-- Entry 1 (Current Role) -->
+                    <div class="timeline-item active-role">
+                        <div class="timeline-status-badge text-mono">ACTIVE_ENGAGEMENT</div>
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-header">
+                            <div class="role-title">GRC Intern</div>
+                            <div class="employer-info">
+                                <span class="employer text-cyan">IEMA Research & Development Pvt. Ltd.</span>
+                                <span class="location text-dim">| Kolkata, India</span>
+                            </div>
+                            <div class="duration text-mono text-green">Nov 2025 – Present</div>
+                        </div>
+                        <div class="timeline-body">
+                            <ul>
+                                <li>
+                                    <span class="bullet-highlight">> VAPT Execution:</span> Performed Vulnerability Assessment and Penetration Testing (VAPT) for multiple banking and financial sector clients, identifying critical vulnerabilities and delivering risk-rated remediation reports.
+                                </li>
+                                <li>
+                                    <span class="bullet-highlight">> Compliance & Auditing:</span> Conducted Information Security (IS) Audits for banking clients, assessing access controls, network security, data classification, and compliance with RBI guidelines and ISO 27001 standards.
+                                </li>
+                                <li>
+                                    <span class="bullet-highlight">> ISO 27001 Framework:</span> Contributed to ISO/IEC 27001:2022 ISMS implementation, including gap analysis, risk assessment, Annex A control mapping, and Statement of Applicability (SoA) preparation.
+                                </li>
+                                <li>
+                                    <span class="bullet-highlight">> Policy Architecture:</span> Drafted and reviewed key information security policies, including Information Security, Access Control, Cryptography, and Incident Management policies.
+                                </li>
+                                <li>
+                                    <span class="bullet-highlight">> Risk Assessment:</span> Performed vendor risk assessments, third-party compliance reviews, and risk treatment planning to support organizational security and compliance objectives.
+                                </li>
+                                <li>
+                                    <span class="bullet-highlight">> Multi-Framework Support:</span> Supported compliance initiatives aligned with ISO 27001, NIST Cybersecurity Framework (CSF), and GDPR requirements across client engagements.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Entry 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-status-badge text-mono">COMPLETED_MISSION</div>
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-header">
+                            <div class="role-title">Project Management & Instructor (Internship)</div>
+                            <div class="employer-info">
+                                <span class="employer text-purple">IEMLabs</span>
+                                <span class="location text-dim">| Kolkata, India</span>
+                            </div>
+                            <div class="duration text-mono text-green">Aug 2024 – Oct 2024</div>
+                        </div>
+                        <div class="timeline-body">
+                            <ul>
+                                <li>
+                                    <span class="bullet-highlight">> Classroom Leadership:</span> Delivered technical instruction and hands-on lab training in cybersecurity fundamentals, ethical hacking principles, and basic web application pentesting.
+                                </li>
+                                <li>
+                                    <span class="bullet-highlight">> Project Management:</span> Coordinated student cohorts, managed training schedules, tracked learning progress, and guided hands-on vulnerability analysis projects.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Entry 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-status-badge text-mono">COMPLETED_MISSION</div>
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-header">
+                            <div class="role-title">Event Management & Presentation</div>
+                            <div class="employer-info">
+                                <span class="employer text-yellow">Straightlight Solution</span>
+                                <span class="location text-dim">| Kolkata, India</span>
+                            </div>
+                            <div class="duration text-mono text-green">May 2022 – Oct 2023</div>
+                        </div>
+                        <div class="timeline-body">
+                            <ul>
+                                <li>
+                                    <span class="bullet-highlight">> Operations Management:</span> Controlled computerized event systems, logistics workflows, and coordination routines for presentations.
+                                </li>
+                                <li>
+                                    <span class="bullet-highlight">> Presentation Execution:</span> Delivered client proposals, structured technical requirements for event layouts, and managed team operations under time constraints.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- SECTION 5: CERTIFICATIONS & CREDENTIALS -->
+            <section id="certs" class="workspace-section">
+                <div class="section-header">
+                    <h2>VERIFIED SECURITY CREDENTIALS</h2>
+                    <div class="decor-line"></div>
+                </div>
+
+                <div class="certs-container">
+                    
+                    <!-- CEH v12 Master Card -->
+                    <div class="cert-card interactive-glow">
+                        <div class="cert-badge-glitch">
+                            <div class="badge-icon-wrap">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            </div>
+                        </div>
+                        <div class="cert-details">
+                            <div class="cert-issuer text-mono text-cyan">EC-COUNCIL</div>
+                            <h3 class="cert-name">CEH v12 Master</h3>
+                            <p class="cert-desc">Certified Ethical Hacker Global Certification validating advanced penetration testing, reconnaissance, and network vulnerability discovery skillsets.</p>
+                            
+                            <div class="cert-scores text-mono">
+                                <div class="score-item">
+                                    <span class="score-lbl">THEORY EXAMINATION:</span>
+                                    <span class="score-val text-green">124 / 125</span>
+                                </div>
+                                <div class="score-item">
+                                    <span class="score-lbl">PRACTICAL CHALLENGE:</span>
+                                    <span class="score-val text-green">19 / 20</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="cert-footer text-mono">
+                            <span>ID: CEHv12_MASTER</span>
+                            <span class="status-pill verified">VERIFIED_VERDICT</span>
+                        </div>
+                    </div>
+
+                    <!-- ISO Certified WAPT & OSINT Card -->
+                    <div class="cert-card interactive-glow">
+                        <div class="cert-badge-glitch">
+                            <div class="badge-icon-wrap">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                            </div>
+                        </div>
+                        <div class="cert-details">
+                            <div class="cert-issuer text-mono text-purple">ISO CERTIFIED // IEMLABS</div>
+                            <h3 class="cert-name">Web Application Penetration Testing (WAPT) & OSINT</h3>
+                            <p class="cert-desc">Certified credentials validation in advanced Web Application security assessments (OWASP Top 10 vulnerabilities, manual/automated exploitation) and Open Source Intelligence gathering techniques.</p>
+                            
+                            <div class="cert-scores text-mono">
+                                <div class="score-item">
+                                    <span class="score-lbl">STANDARDS:</span>
+                                    <span class="score-val text-purple">ISO ISO/IEC 27001 COMPLIANT</span>
+                                </div>
+                                <div class="score-item">
+                                    <span class="score-lbl">COMPETENCY:</span>
+                                    <span class="score-val text-cyan">OFFENSIVE VAPT & INTEL</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="cert-footer text-mono">
+                            <span>ID: WAPT_OSINT_ISO</span>
+                            <span class="status-pill verified">VERIFIED_VERDICT</span>
+                        </div>
+                    </div>
+
+                    <!-- Rank Card -->
+                    <div class="cert-card interactive-glow unique-rank-card">
+                        <div class="cert-badge-glitch">
+                            <div class="badge-icon-wrap">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 14.66V17c0 .55-.45 1-1 1H4v2h16v-2h-5c-.55 0-1-.45-1-1v-2.34M12 2a4 4 0 0 1 4 4v7a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"/></svg>
+                            </div>
+                        </div>
+                        <div class="cert-details">
+                            <div class="cert-issuer text-mono text-yellow">GLOBAL LEADERBOARD</div>
+                            <h3 class="cert-name">EC-Council Leaderboard #2 Rank</h3>
+                            <p class="cert-desc">Secured the second place on the global leaderboard rank on the EC-Council certification portal, illustrating exceptional mastery of technical concepts and practical exploitation vectors.</p>
+                            
+                            <div class="cert-scores text-mono">
+                                <div class="score-item">
+                                    <span class="score-lbl">GLOBAL RANK:</span>
+                                    <span class="score-val text-yellow">#2 WORLDWIDE</span>
+                                </div>
+                                <div class="score-item">
+                                    <span class="score-lbl">EVALUATION:</span>
+                                    <span class="score-val text-green">100% SECURE SCORE</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="cert-footer text-mono">
+                            <span>ID: EC_LEADERBOARD_02</span>
+                            <span class="status-pill verified">VERIFIED_RECORD</span>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- SECTION 6: SECURE CONTACT PANEL -->
+            <section id="contact" class="workspace-section">
+                <div class="section-header">
+                    <h2>SECURE TRANSMISSION PROTOCOL</h2>
+                    <div class="decor-line"></div>
+                </div>
+
+                <div class="contact-layout">
+                    <!-- Left: Contact Details (Decrypted logs) -->
+                    <div class="console-panel contact-details-panel">
+                        <div class="panel-header">
+                            <span class="panel-title text-mono">SYSTEM_NODE_RESOLVER</span>
+                        </div>
+                        <div class="panel-body text-mono">
+                            <p class="text-dim">// Direct physical and network coordinates of target node:</p>
+                            
+                            <div class="info-terminal-row">
+                                <span class="lbl">[EMAIL] :</span>
+                                <a href="mailto:rswarnava155@gmail.com" class="val text-green">rswarnava155@gmail.com</a>
+                            </div>
+
+                            <div class="info-terminal-row">
+                                <span class="lbl">[PHONE] :</span>
+                                <a href="tel:+917044344886" class="val text-cyan">+91 7044344886</a>
+                            </div>
+
+                            <div class="info-terminal-row">
+                                <span class="lbl">[LINKEDIN] :</span>
+                                <a href="https://www.linkedin.com/in/swarnava-roy-167439319/" target="_blank" rel="noopener noreferrer" class="val text-purple">linkedin.com/in/swarnava-roy-167439319/</a>
+                            </div>
+
+                            <div class="info-terminal-row">
+                                <span class="lbl">[LOCATION] :</span>
+                                <span class="val">Kolkata, West Bengal, India</span>
+                            </div>
+
+                            <div class="grid-display-box mt-4">
+                                <div class="box-line text-dim">--- SECURITY CORRELATION MATRIX ---</div>
+                                <div class="box-line">IP_TARGET: SECURE_HOST</div>
+                                <div class="box-line">COMPLIANCE: GDPR & ISO 27001 READY</div>
+                                <div class="box-line">PGP_STATUS: NOT_EXPOSED</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Form panel (Secure Input) -->
+                    <div class="console-panel contact-form-panel">
+                        <div class="panel-header">
+                            <span class="panel-title text-mono">SECURE_MESSAGE_TRANSCEIVER</span>
+                            <div class="panel-actions">
+                                <span class="action-dot"></span>
+                                <span class="action-dot"></span>
+                                <span class="action-dot"></span>
+                            </div>
+                        </div>
+                        <div class="panel-body">
+                            <form id="secure-contact-form" class="cyber-form">
+                                <div class="form-group">
+                                    <label for="visitor-name" class="text-mono">SENDER_NAME:</label>
+                                    <div class="input-wrap">
+                                        <span class="input-prefix">></span>
+                                        <input type="text" id="visitor-name" name="name" required placeholder="Who goes there?">
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="visitor-email" class="text-mono">SENDER_CORRESPONDENCE_URI (EMAIL):</label>
+                                    <div class="input-wrap">
+                                        <span class="input-prefix">></span>
+                                        <input type="email" id="visitor-email" name="email" required placeholder="contact@domain.com">
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="visitor-message" class="text-mono">TRANSMISSION_PAYLOAD (MESSAGE):</label>
+                                    <div class="input-wrap text-area-wrap">
+                                        <span class="input-prefix">></span>
+                                        <textarea id="visitor-message" name="message" rows="5" required placeholder="Enter transmission details..."></textarea>
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="transmit-btn text-mono" id="form-submit-btn">
+                                    <span class="btn-text">TRANSMIT_PAYLOAD</span>
+                                    <span class="btn-scan-line"></span>
+                                </button>
+                                
+                                <div class="form-status text-mono mt-3" id="form-status"></div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="cyber-footer text-mono text-dim">
+            <div>SWARNAVA_ROY &copy; 2026 // ALL SYSTEM PARAMETERS OPERATIONAL</div>
+            <div class="security-classification">CLASSIFIED: PUBLIC_RECON</div>
+        </footer>
+    </div>
+
+    <!-- Custom Scripts -->
+    <script src="app.js"></script>
+</body>
+</html>
